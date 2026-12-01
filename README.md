@@ -34,14 +34,6 @@
 
 ---
 
-### 📊 GitHub Activity & Streak
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=rihemmajdoub-creator&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
-
 <div align="center">
   <sub>✨ Open to collaborations on <b>Data Science</b>, <b>AI</b>, and <b>Full-Stack Software Engineering</b> projects! ✨</sub>
 </div>
